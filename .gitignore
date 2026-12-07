@@ -1,0 +1,11 @@
+# Служебные файлы Python
+__pycache__/
+*.pyc
+
+# Настройки редактора
+.vscode/
+.idea/
+
+# Системные файлы
+Thumbs.db
+.DS_Store
